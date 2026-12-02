@@ -228,3 +228,5 @@ logs/
 mlruns/
 mlflow.db
 
+
+GUIDE.md
