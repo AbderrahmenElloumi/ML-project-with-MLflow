@@ -25,4 +25,5 @@ class PredictionPipeline:
 
     def predict(self, data):
         df = pd.DataFrame(data, columns=FEATURES)
-        return self.model.predict(self.scaler.transform(df))
+        scaled = pd.DataFrame(self.scaler.transform(df), columns=FEATURES)
+        return self.model.predict(scaled)
